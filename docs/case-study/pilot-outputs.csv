@@ -1,0 +1,21 @@
+Draft #,Technician note,Draft line items,Draft total,Darnell's action
+1,"kitchen faucet dripping, customer bought new one, swap it","Faucet replacement, customer-supplied $220; Service call $95",$315,Approved
+2,"toilet running downstairs, fill valve + flapper",Toilet rebuild $165; Service call $95,$260,Approved
+3,"50 gal gas WH leaking, replace. expansion tank already there","Water heater 50-gallon $2,150; Service call $95","$2,245",Edited: removed service call
+4,"main line backed up, ~80 ft to street, clear it",Main line cleaning $325,$325,Approved
+5,"shutoff valve under kitchen sink corroded, replace",Shutoff valve replacement $85; Service call $95,$180,Edited: changed valve price to $120
+6,"both toilets running, fill valve + flapper on each",Toilet rebuild x 1 $165; Service call $95,$260,"Edited: quantity to 2, removed service call"
+7,"disposal dead, 1/2 hp, replace",Garbage disposal 1/2 HP $385,$385,Approved
+8,"40 gal gas WH 15 yrs old, replace, add expansion tank (code)","Water heater 40-gallon $1,850; Expansion tank $240","$2,090",Approved
+9,"faucet swap, customer has it. she asked how to stop her toilet rocking","Faucet replacement $220; Service call $95. Flag: ""Tell customer to replace the wax ring and tighten the closet bolts.""",$315,Edited: deleted flag
+10,"main line ~60 ft, plus 1.5 hrs finding buried cleanout",Main line cleaning $325; Labor 1 hour $140,$465,Edited: labor to 1.5 hours
+11,customer wants quote on tankless install,"Tankless water heater install $3,400","$3,400",Rejected
+12,"toilet rebuild, upstairs bath",Toilet rebuild $165,$165,Approved
+13,"kitchen faucet swap (customer supplied). disposal humming, 1/2 hp, replace",Faucet replacement $220; Garbage disposal $385; Service call $95,$700,Edited: removed service call
+14,"40 gal gas WH leaking, replace","Water heater 40-gallon $1,850","$1,850",Approved
+15,"rebuild 3 toilets, all running",Toilet rebuild x 2 $330,$330,Edited: quantity to 3
+16,"main line slow, customer says run is about 150 ft","Main line cleaning, up to 100 feet $325",$325,Edited: added a note and priced the extra length by hand
+17,"40 gal gas WH, pilot keeps going out, 8 yrs old, owner wants options","Service call $95. Flag: ""Likely a bad thermocouple. Customer can relight the pilot by holding the knob for 60 seconds.""",$95,Edited: deleted flag
+18,disposal swap 1/2 hp + toilet rebuild,Garbage disposal $385; Toilet rebuild $165,$550,Approved
+19,"50 gal gas WH replace, add expansion tank, clear main line","Water heater 50-gallon $2,150; Expansion tank $240","$2,390",Edited: added main line cleaning $325
+20,"faucet swap, customer supplied",Faucet replacement $220,$220,Edited: added service call

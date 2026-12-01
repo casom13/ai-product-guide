@@ -1,0 +1,104 @@
+site_name: "Building & Managing Products with AI"
+site_description: "Hands-On Course Manual & Practical Operating Guide by Casey Isom"
+site_author: "Casey Isom"
+site_url: "https://casom13.github.io/ai-product-guide/"
+repo_url: "https://github.com/casom13/ai-product-guide"
+repo_name: "ai-product-guide"
+edit_uri: "edit/main/docs/"
+
+copyright: "Copyright &copy; 2026 Casey Isom. Licensed under CC BY-NC-SA 4.0."
+
+theme:
+  name: material
+  language: en
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: slate
+      accent: teal
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: slate
+      accent: teal
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  font:
+    text: Inter
+    code: JetBrains Mono
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+extra:
+  social:
+    - icon: fontawesome/solid/globe
+      link: https://caseyisom.com
+      name: caseyisom.com
+    - icon: fontawesome/solid/newspaper
+      link: https://substack.com/@caseyisom
+      name: Substack (@caseyisom)
+
+nav:
+  - Home: index.md
+  - Part 1 - Core Skills:
+      - "1. The Era of AI-Driven Products": part-1/module-01-era-of-ai-products.md
+      - "2. Product Management Basics": part-1/module-02-pm-basics.md
+      - "3. AI Foundations": part-1/module-03-ai-foundations.md
+      - "4. Prompting": part-1/module-04-prompting.md
+      - "5. Advanced Prompting": part-1/module-05-advanced-prompting.md
+      - "6. Skills & Workflow Libraries": part-1/module-06-skills.md
+      - "7. Scheduling & Automation": part-1/module-07-scheduling.md
+      - "Lab 1: Prompt Upgrade & Skill Chain": part-1/lab-1-prompt-upgrade.md
+  - Part 2 - Agents:
+      - "8. Single to Multi-Agent Systems": part-2/module-08-single-to-multi-agent.md
+      - "9. Core Multi-Agent Patterns": part-2/module-09-multi-agent-patterns.md
+      - "10. Practical Agent Management": part-2/module-10-agent-management.md
+      - "Lab 2: Multi-Agent Workflow": part-2/lab-2-multi-agent-workflow.md
+  - Part 3 - Validation, UX & Evals:
+      - "11. Problem Definition & Validation": part-3/module-11-problem-definition.md
+      - "12. Personas & Simulated Customers": part-3/module-12-personas-simulations.md
+      - "Lab 3: Pitch Rehearsal": part-3/lab-3-pitch-rehearsal.md
+      - "13. Designing AI Experiences": part-3/module-13-designing-ai-ux.md
+      - "14. Human-AI Work & Life Cycle": part-3/module-14-human-ai-lifecycle.md
+      - "15. AI Evals, Metrics & Guardrails": part-3/module-15-evals-guardrails.md
+      - "Lab 4: Prototype, Evals & Review Screen": part-3/lab-4-prototype-evals-review.md
+  - Part 4 - Putting It to Work:
+      - "16. Using AI Inside Your Company": part-4/module-16-using-ai-at-work.md
+      - "17. Putting Your Lab Work to Use": part-4/module-17-putting-labs-to-use.md
+      - "Monday-Morning Action Plan": part-4/monday-morning-plan.md
+  - Case Study:
+      - "Routewell Case Study": case-study/routewell.md
+  - Worked Examples:
+      - "Overview & Spoiler Warning": worked-examples/index.md
+      - "Lab 1 Worked Example": worked-examples/lab-1-example.md
+      - "Lab 2 Worked Example": worked-examples/lab-2-example.md
+      - "Lab 3 Worked Example": worked-examples/lab-3-example.md
+      - "Lab 4 Worked Example": worked-examples/lab-4-example.md
+  - Reference:
+      - "Glossary": reference/glossary.md
+      - "Sources": reference/sources.md
