@@ -1,7 +1,7 @@
 # Building & Managing Products with AI
 
 **Hands-On Course Manual & Practical Operating Guide**  
-*Version 1.0 (December 2026) | Created by [Casey Isom](https://caseyisom.com), Principal Product Consultant (15+ years in technical product management, engineering, and AI-accelerated product delivery)*
+*Version 1.0 (December 2026) | Created by [Casey Isom](https://caseyisom.com), Principal Product Consultant (15+ years in technical product management and engineering, now focused on AI-accelerated product delivery)*
 
 ## How to Use This Guide
 

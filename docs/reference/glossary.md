@@ -30,7 +30,6 @@
 
 - **Backlog**: The ordered list of work a team may do next.
 - **Churn**: The share of customers who cancel in a given period.
-- **CSPO (Certified Scrum Product Owner)**: A certification in the product owner role within the Scrum method.
 - **Discovery and delivery**: Deciding what to build (discovery) and building it (delivery). Running both at once is called dual-track agile.
 - **Fake-door test**: A page or button for a feature that does not exist yet, used to measure how many people try to use it.
 - **Gross margin**: Revenue minus the direct cost of delivering the product, as a share of revenue.

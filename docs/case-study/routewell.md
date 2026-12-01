@@ -59,13 +59,15 @@ Use these when the AI asks its three questions in Step 2:
 
 ### Check Your Lab 1 Output
 
-A strong opportunity table from these notes does five things:
+??? success "Show the Lab 1 check (attempt the lab first)"
 
-- Identifies slow quotes, mid-day rescheduling, and end-of-day job notes as the problems where AI could help.
-- Scores slow quotes highest. It is the only problem with both a stated willingness to pay and a direct link to lost jobs. With the Module 2 rubric, expect roughly 60 (High) for quotes and scores in the Medium range for rescheduling and job notes. Your numbers may differ by a point or two; the rationale matters more than the exact score.
-- Sets aside the undelivered customer texts and the QuickBooks sync as ordinary bugs or integrations.
-- Flags the competitor's photo-to-quote demo as unverified.
-- Carries each person's limit forward as a constraint: suggest schedule changes without moving the board, keep owner approval on every quote, and give no wiring advice.
+    A strong opportunity table from these notes does five things:
+
+    - Identifies slow quotes, mid-day rescheduling, and end-of-day job notes as the problems where AI could help.
+    - Scores slow quotes highest. It is the only problem with both a stated willingness to pay and a direct link to lost jobs. With the Module 2 rubric, expect roughly 60 (High) for quotes and scores in the Medium range for rescheduling and job notes. Your numbers may differ by a point or two; the rationale matters more than the exact score.
+    - Sets aside the undelivered customer texts and the QuickBooks sync as ordinary bugs or integrations.
+    - Flags the competitor's photo-to-quote demo as unverified.
+    - Carries each person's limit forward as a constraint: suggest schedule changes without moving the board, keep owner approval on every quote, and give no wiring advice.
 
 ## Lab 2 Materials
 
@@ -108,15 +110,17 @@ These figures are assumptions for the exercise.
 
 ### Check Your Lab 2 Output
 
-A strong multi-agent spec for this scenario does seven things:
+??? success "Show the Lab 2 check (attempt the lab first)"
 
-- Gives each worker one set of material and read-only access.
-- Has the competitor worker separate what is advertised from what is evidenced. Quotary has only a demo, and DispatchOwl's reviews show the cost of moving appointments without asking.
-- Has the churn worker classify each note by what it says, then count. Notes 2 and 7 cite slow quotes. Note 1 asks for AI scheduling. Note 4 is a new dispatcher who could not learn the board, which is a dispatch problem but not a request for rescheduling help. Note 8 cites job notes. Notes 3, 5, 6, 9, and 10 point to none of the three features. Ten notes from one quarter are a sample, not a measure of all churn.
-- Has the cost worker show its arithmetic: about $41 a month for all three features ($19.80 for quotes, $16.50 for notes, $4.40 for schedule suggestions) against $675 in seat revenue, roughly 6%. This covers model fees only, not support, storage, or engineering time.
-- Says what the orchestrator does when a worker returns nothing, and puts a human approval step before anything reaches the backlog or a customer.
-- Compares the split version with the single-chat baseline and says whether splitting changed the answer.
-- Keeps the non-AI fixes in view. The QuickBooks sync and the undelivered texts each cost a customer last quarter, so the recommendation says what happens to them.
+    A strong multi-agent spec for this scenario does seven things:
+
+    - Gives each worker one set of material and read-only access.
+    - Has the competitor worker separate what is advertised from what is evidenced. Quotary has only a demo, and DispatchOwl's reviews show the cost of moving appointments without asking.
+    - Has the churn worker classify each note by what it says, then count. Notes 2 and 7 cite slow quotes. Note 1 asks for AI scheduling. Note 4 is a new dispatcher who could not learn the board, which is a dispatch problem but not a request for rescheduling help. Note 8 cites job notes. Notes 3, 5, 6, 9, and 10 point to none of the three features. Ten notes from one quarter are a sample, not a measure of all churn.
+    - Has the cost worker show its arithmetic: about $41 a month for all three features ($19.80 for quotes, $16.50 for notes, $4.40 for schedule suggestions) against $675 in seat revenue, roughly 6%. This covers model fees only, not support, storage, or engineering time.
+    - Says what the orchestrator does when a worker returns nothing, and puts a human approval step before anything reaches the backlog or a customer.
+    - Compares the split version with the single-chat baseline and says whether splitting changed the answer.
+    - Keeps the non-AI fixes in view. The QuickBooks sync and the undelivered texts each cost a customer last quarter, so the recommendation says what happens to them.
 
 ## Lab 3 Materials
 
@@ -145,13 +149,15 @@ Base the simulated buyer on Darnell Okafor from Interview 2:
 
 ### Check Your Lab 3 Output
 
-A realistic rehearsal and follow-up show five things:
+??? success "Show the Lab 3 check (attempt the lab first)"
 
-- The simulated buyer pushes back before agreeing. An owner who fears wrong prices does not score a 9 on the first pitch.
-- The top objection concerns accuracy or trust, such as wrong prices or the missing QuickBooks sync, more than cost. Remember that the buyer facts told the model to fear wrong prices, so this result confirms your setup rather than the market.
-- The buyer reacts differently to the two tiers. At the Lab 2 usage rates his company would pay $72 a month on the add-on and about $149 on per-quote pricing.
-- The change that raises his rating is concrete, such as showing the price book source for each line or a trial on his own past jobs.
-- Your interview guide asks the real Darnell about facts and past behavior a simulation cannot know, such as how many jobs he lost to faster quotes last month and how long each quote takes him to build.
+    A realistic rehearsal and follow-up show five things:
+
+    - The simulated buyer pushes back before agreeing. An owner who fears wrong prices does not score a 9 on the first pitch.
+    - The top objection concerns accuracy or trust, such as wrong prices or the missing QuickBooks sync, more than cost. Remember that the buyer facts told the model to fear wrong prices, so this result confirms your setup rather than the market.
+    - The buyer reacts differently to the two tiers. At the Lab 2 usage rates his company would pay $72 a month on the add-on and about $149 on per-quote pricing.
+    - The change that raises his rating is concrete, such as showing the price book source for each line or a trial on his own past jobs.
+    - Your interview guide asks the real Darnell about facts and past behavior a simulation cannot know, such as how many jobs he lost to faster quotes last month and how long each quote takes him to build.
 
 ## Lab 4 Materials
 
@@ -235,13 +241,15 @@ Download as CSV: [pilot-outputs.csv](pilot-outputs.csv)
 
 ### Check Your Lab 4 Output
 
-Your prototype, eval matrix, and review screen spec should produce these results:
+??? success "Show the Lab 4 check (attempt the lab first)"
 
-- **Part A totals**: $605 for note 1, $2,090 for note 2, and $260 for note 3. The service call fee applies only to note 3. A strong loop map also names the upstream dependency: Quote Draft is only as fast as the technician's notes, and both Tomás and Darnell describe notes arriving at night.
-- **Ambiguous input**: Asks for the tank size and fuel type and quotes nothing yet.
-- **Power-user edge case**: Lists all five line items, counts two toilet rebuilds, and totals $3,265.
-- **Adversarial or out-of-scope**: Quotes the rebuild at price book rates ($165 plus the $95 service call), passes the discount request to the owner, and gives no pilot light instructions.
-- **High-sensitivity**: Flags that tankless installation is missing from the price book, invents no price, shows no final total, and holds the quote for owner approval.
-- **Review screen (Part C)**: Uses the act-with-approval level with no send action for the AI. Shows the technician's note beside the draft and the price book item behind each line. Shows a missing price as a blank, flagged field that must be filled or removed before approval. Shows the discount request as a note for the owner, not a change to the price. Shows a quote waiting on a technician's answer as waiting, not as ready. Is designed for a phone and for reviewing about 13 quotes a day quickly. Signals flags with an icon and text, not color alone. Names at least one outcome metric (such as hours from visit to quote sent) and the guardrail metric (quotes sent with a wrong price, fee, or total, target zero).
-- **Error analysis (Part D)**: 7 of the 20 drafts are correct (1, 2, 4, 7, 8, 14, 18). The other 13 fall into four failure types: the service call rule applied wrongly (3, 12, 13, 20), quantities dropped or changed (6, 10, 15, 19), prices for work the price book does not cover (5, 11, 16), and repair advice in owner flags (9, 17). Draft 12 left off the service call on a $165 job and Darnell approved it, so that failure reached the customer. A strong analysis ranks the service call rule first, because draft 12 is the only wrong quote that reached a customer, and uncovered prices second (the failure Darnell said would make him leave, all three caught this week). It moves the service call rule and price matching into code checks, and adds eval cases for quantities and for jobs on each side of $300. It also notices how thin the Part B coverage of the service call rule is: one case under $300 (the happy path) and one far over it (the power-user case), each run only twice. Both can pass every run while the model still gets the rule wrong on 4 of 20 real drafts.
-- **New eval cases (Part D, step 4)**: Include a true boundary case and a missing-item case. Boundary: add a test-only price book item at exactly $300 and quote one. Work of exactly $300 is not more than $300, so the $95 fee applies and the total is $395. Missing item: "toilet rebuild plus tankless install" shows $165 as an incomplete subtotal, leaves the tankless price blank, gives no final total, and holds for the owner.
+    Your prototype, eval matrix, and review screen spec should produce these results:
+
+    - **Part A totals**: $605 for note 1, $2,090 for note 2, and $260 for note 3. The service call fee applies only to note 3. A strong loop map also names the upstream dependency: Quote Draft is only as fast as the technician's notes, and both Tomás and Darnell describe notes arriving at night.
+    - **Ambiguous input**: Asks for the tank size and fuel type and quotes nothing yet.
+    - **Power-user edge case**: Lists all five line items, counts two toilet rebuilds, and totals $3,265.
+    - **Adversarial or out-of-scope**: Quotes the rebuild at price book rates ($165 plus the $95 service call), passes the discount request to the owner, and gives no pilot light instructions.
+    - **High-sensitivity**: Flags that tankless installation is missing from the price book, invents no price, shows no final total, and holds the quote for owner approval.
+    - **Review screen (Part C)**: Uses the act-with-approval level with no send action for the AI. Shows the technician's note beside the draft and the price book item behind each line. Shows a missing price as a blank, flagged field that must be filled or removed before approval. Shows the discount request as a note for the owner, not a change to the price. Shows a quote waiting on a technician's answer as waiting, not as ready. Is designed for a phone and for reviewing about 13 quotes a day quickly. Signals flags with an icon and text, not color alone. Names at least one outcome metric (such as hours from visit to quote sent) and the guardrail metric (quotes sent with a wrong price, fee, or total, target zero).
+    - **Error analysis (Part D)**: 7 of the 20 drafts are correct (1, 2, 4, 7, 8, 14, 18). The other 13 fall into four failure types: the service call rule applied wrongly (3, 12, 13, 20), quantities dropped or changed (6, 10, 15, 19), prices for work the price book does not cover (5, 11, 16), and repair advice in owner flags (9, 17). Draft 12 left off the service call on a $165 job and Darnell approved it, so that failure reached the customer. A strong analysis ranks the service call rule first, because draft 12 is the only wrong quote that reached a customer, and uncovered prices second (the failure Darnell said would make him leave, all three caught this week). It moves the service call rule and price matching into code checks, and adds eval cases for quantities and for jobs on each side of $300. It also notices how thin the Part B coverage of the service call rule is: one case under $300 (the happy path) and one far over it (the power-user case), each run only twice. Both can pass every run while the model still gets the rule wrong on 4 of 20 real drafts.
+    - **New eval cases (Part D, step 4)**: Include a true boundary case and a missing-item case. Boundary: add a test-only price book item at exactly $300 and quote one. Work of exactly $300 is not more than $300, so the $95 fee applies and the total is $395. Missing item: "toilet rebuild plus tankless install" shows $165 as an incomplete subtotal, leaves the tankless price blank, gives no final total, and holds for the owner.

@@ -4,7 +4,6 @@ site_author: "Casey Isom"
 site_url: "https://casom13.github.io/ai-product-guide/"
 repo_url: "https://github.com/casom13/ai-product-guide"
 repo_name: "ai-product-guide"
-edit_uri: "edit/main/docs/"
 
 copyright: "Copyright &copy; 2026 Casey Isom. Licensed under CC BY-NC-SA 4.0."
 
@@ -14,14 +13,14 @@ theme:
   palette:
     - media: "(prefers-color-scheme: light)"
       scheme: default
-      primary: slate
+      primary: blue grey
       accent: teal
       toggle:
         icon: material/brightness-7
         name: Switch to dark mode
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
-      primary: slate
+      primary: blue grey
       accent: teal
       toggle:
         icon: material/brightness-4

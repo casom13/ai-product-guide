@@ -11,10 +11,10 @@ By [Casey Isom](https://caseyisom.com), Principal Product Consultant
 - **4 Hands-On Labs:** Built around one B2B field-service case study (*Routewell*), progressing from discovery synthesis to multi-agent design, pitch rehearsal, prototyping, review screen specs, and error analysis.
 - **Lab Assets & Worked Examples:** Copyable prompts, a downloadable 20-row pilot dataset (`docs/case-study/pilot-outputs.csv`), and separate worked examples for every lab.
 
-## More Writing & Workshops
+## More Writing
 
 - Essays on AI product management and software craft: [Substack (@caseyisom)](https://substack.com/@caseyisom)
-- Consulting and live one-day team workshops: [caseyisom.com](https://caseyisom.com)
+- Portfolio: [caseyisom.com](https://caseyisom.com)
 
 ## License
 
