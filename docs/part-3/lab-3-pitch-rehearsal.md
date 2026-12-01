@@ -1,10 +1,10 @@
 # Hands-On Lab #3: Pitch Rehearsal with a Simulated Buyer
 
-**Time**: 25 minutes | **Objective**: Rehearse a product pitch and pricing with a simulated buyer, then turn what you learn into an interview guide for a real customer.
+**Suggested timebox**: about 25 minutes | **Objective**: Rehearse a product pitch and pricing with a simulated buyer, then turn what you learn into an interview guide for a real customer.
 
 [Case Study: Routewell](../case-study/routewell.md#lab-3-materials) has a pitch, two pricing tiers, and buyer facts.
 
-## Step 1: Set Up the Simulated Buyer (6 Minutes)
+## Step 1: Set Up the Simulated Buyer
 
 Write the standing instructions for your target buyer (pasted as your first message), grounded only in what you know from research, with explicit realism instructions (tell the model not to be polite or easily sold). Where the buyer facts do not cover an item below, tell the model it is unknown rather than letting it invent an answer:
 
@@ -13,7 +13,7 @@ Write the standing instructions for your target buyer (pasted as your first mess
 - Reasons they have rejected software before.
 - Specific concerns about AI (privacy, accuracy, setup effort).
 
-## Step 2: Discovery Conversation (7 Minutes)
+## Step 2: Discovery Conversation
 
 Talk with the simulated buyer for about 5 turns to explore:
 
@@ -21,7 +21,7 @@ Talk with the simulated buyer for about 5 turns to explore:
 - **See & Hear**: What peers, competitors, and their own customers are telling them.
 - **Pain & Gain**: Where current workarounds fail.
 
-## Step 3: Pitch & Pricing Test (6 Minutes)
+## Step 3: Pitch & Pricing Test
 
 Pitch the product and the two pricing tiers. Ask the buyer to:
 
@@ -31,7 +31,7 @@ Pitch the product and the two pricing tiers. Ask the buyer to:
 
 The rating is a rehearsal device for drawing out specifics. It does not measure demand, and the change it points to is a hypothesis to test with real buyers.
 
-## Step 4: Write the Real Interview Guide (6 Minutes)
+## Step 4: Write the Real Interview Guide
 
 Write 4 to 6 questions for a call with a real buyer. Include at least two questions the simulation could not answer, such as facts about their business or what they have done in the past (not what they would do in the future).
 

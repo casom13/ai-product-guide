@@ -10,7 +10,7 @@ The four labs produce the parts of a strong product case study. Present them as 
 2. **The Evidence and the Decision**: Your scored opportunity table ([Lab 1](../part-1/lab-1-prompt-upgrade.md)) and the churn and cost evidence from your agent workflow ([Lab 2](../part-2/lab-2-multi-agent-workflow.md)). Show the scores you changed and why.
 3. **The Bet**: Your press release (Lab 1), with the limits customers asked for.
 4. **The Test**: Your pitch rehearsal and the real interview guide it produced ([Lab 3](../part-3/lab-3-pitch-rehearsal.md)). Be explicit that the simulation was rehearsal, not validation.
-5. **The Design**: Your review screen spec and its autonomy level ([Lab 4, Part C](../part-3/lab-4-prototype-evals-review.md#part-c-specify-the-review-screen-15-minutes)).
+5. **The Design**: Your review screen spec and its autonomy level ([Lab 4, Part C](../part-3/lab-4-prototype-evals-review.md#part-c-specify-the-review-screen)).
 6. **How You Would Know It Works**: Your eval matrix (Lab 4, Part B), your error analysis (Part D), and your outcome and guardrail metrics.
 7. **What You Would Do Next**: The first real customer test and what result would change your plan.
 
