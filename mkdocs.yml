@@ -63,6 +63,9 @@ extra:
       link: https://substack.com/@caseyisom
       name: Substack (@caseyisom)
 
+extra_css:
+  - stylesheets/extra.css
+
 nav:
   - Home: index.md
   - Part 1 - Core Skills:
